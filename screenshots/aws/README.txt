@@ -1,1 +1,1 @@
-As these images contain sensitive information, you will need to contact me for the decryption key to access the directory.
+As these images contain sensitive information, see page iv of JOMahony-FYP-Aeroq-Report.wordx on Moodle for the decryption key.
